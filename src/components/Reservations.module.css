@@ -1,0 +1,201 @@
+.section {
+  background: var(--dark);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.info p {
+  color: rgba(245, 240, 232, 0.55);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.infoTitle {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.infoTitle em {
+  font-style: italic;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.rowText {
+  color: rgba(245, 240, 232, 0.6);
+  font-size: 0.87rem;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.rowText strong {
+  color: var(--cream);
+  font-weight: 400;
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 169, 110, 0.15);
+  border-radius: 4px;
+  padding: 2.5rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.group label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(245, 240, 232, 0.45);
+}
+
+.group input,
+.group select,
+.group textarea {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  color: var(--cream);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  font-family: 'DM Sans', sans-serif;
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.group input:focus,
+.group select:focus,
+.group textarea:focus {
+  border-color: var(--gold);
+}
+
+.group select option {
+  background: #1a1814;
+  color: var(--cream);
+}
+
+.group textarea {
+  resize: none;
+  height: 80px;
+}
+
+.submit {
+  width: 100%;
+  background: var(--gold);
+  color: var(--dark);
+  padding: 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: opacity 0.2s;
+  font-family: 'DM Sans', sans-serif;
+  margin-top: 0.5rem;
+}
+
+.submit:hover {
+  opacity: 0.85;
+}
+
+.success {
+  text-align: center;
+  padding: 2rem;
+}
+
+.check {
+  font-size: 2.5rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.success h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+  color: var(--cream);
+}
+
+.success p {
+  color: rgba(245, 240, 232, 0.55);
+  font-size: 0.87rem;
+}
+
+.resetBtn {
+  margin-top: 1.5rem;
+  background: transparent;
+  border: 1px solid rgba(201, 169, 110, 0.4);
+  color: var(--gold);
+  padding: 0.6rem 1.5rem;
+  cursor: pointer;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  font-family: 'DM Sans', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.resetBtn:hover {
+  border-color: var(--gold);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}
